@@ -16,3 +16,23 @@
 | tnc0.model    | 设备型号                   | tinyaprs                  | 目前只支持tinyaprs               |   |
 | tnc0.name     | 设备名称                   |                           | 未启用                           |   |
 | tnc0.init     | 设备初始化命令串           |                           | 用于初始化或者切换模式。尚未启用 |   |
+
+
+#### 配置SAMPLE
+  ```
+#
+# The TinyAPRS Configuration
+#
+
+server = rotate.aprs2.net:14580
+callsign = BG5HHP-13
+passcode = -1
+filter = r/30.2731/120.1543/50
+tnc0.device = /dev/ttyUSB0
+tnc0.model = tinyaprs
+beacon.symbol = R&
+beacon.lat = 3014.46N
+beacon.lon = 12008.44E
+beacon.text = Greetings from iGate/TinyAPRS
+logfile = /var/log/tinyaprs.log
+   ```
